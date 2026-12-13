@@ -1,6 +1,18 @@
 [
   {
     "date": "2026-12-13",
+    "category": "CT",
+    "importance": "低",
+    "headline": "大久保病院、CT・MRIの遠隔読影支援体制を導入 - Dellows News",
+    "summary": "社会医療法人社団 大久保病院で、保険医療機関間連携による遠隔画像診断支援サービスが導入された。CT・MRI画像を連携先の保険医療機関に送り、医師による読影結果を受け取る仕組みで、専門医不足への対応と安…",
+    "why": "",
+    "source": "Dellows News",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE01OUVLY1dEd19SdEJkM0IzYUxHRVYtbzQ4WDQzUEFvZFFSVjBYY3VhcWhWVW1OdFNHdVo0aVlDSEpGSkpyVElZ?oc=5",
+    "track": "general",
+    "summary_tried": "2026-12-13"
+  },
+  {
+    "date": "2026-12-13",
     "category": "マンモグラフィ",
     "importance": "低",
     "headline": "臨床的・遺伝的なリスク層別化乳癌検診でステージIIB以上の乳癌罹患率が有意に減少、米国の大規模RCTより【SABCS 2026】 - 日経メディカル",
@@ -2386,18 +2398,6 @@
     "why": "",
     "source": "Excite エキサイト",
     "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CeS00SEM0VHE3RUdOcklRZHY2V2pTYTM4QXVnd05MaElYU0NKUXdSd25Za2FGNzdGZklJb09iX0VWT295SzJEVWFfeGdkUElzTl9qVjFwcTBWZkpEUlZVdl9YN0xTVGVDRWdYQlhjNFJtTWRF?oc=5",
-    "track": "general",
-    "summary_tried": "2026-11-17"
-  },
-  {
-    "date": "2026-11-17",
-    "category": "マンモグラフィ",
-    "importance": "低",
-    "headline": "乳がん検診に新たな選択肢。検査時の痛みや不安に配慮した「ドゥイブス・サーチ」とは - カワコレメディア",
-    "summary": "乳がんは、日本人女性がかかるがんの中でもっとも頻度が高いがんで、最新のデータでは女性の8人に1人*がかかるとされ、血縁者に乳がんの方がいる場合はリスクが高まることも知られています。",
-    "why": "",
-    "source": "カワコレメディア",
-    "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1ZZFVFYUVlR1JmSGhVVHJKaXRZWGMwUnBWZ29NSGNvRERROThfWUNpdFd3emREdi1aYkNUM2dLYTdfZFJWdXROcjNaRURLeXppMGRsVmN6VVg?oc=5",
     "track": "general",
     "summary_tried": "2026-11-17"
   }
