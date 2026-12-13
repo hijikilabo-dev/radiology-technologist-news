@@ -1,6 +1,30 @@
 [
   {
     "date": "2026-12-13",
+    "category": "一般撮影",
+    "importance": "低",
+    "headline": "「折れてる」とは言えない放射線技師 vs「骨折してますか？」レントゲン結果を知りたい患者!!画像所見は、顔面で伝えるしかないよね【インタビュー】 - ウォーカープラス",
+    "summary": "放射線技師は、患者さんに「折れてますか？」と聞かれることも多い。しかし、医師免許を持たないため画像所見の診断を行うことは…",
+    "why": "",
+    "source": "ウォーカープラス",
+    "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DRlQyWHkzR0lJTUxxNEphZVc3UzhhOE1ycmItaWVBN1hyYlBTYTM1Q216NVdubHRSalRGZDlKUkZDaDZqeUdKNXBnTnZtVlNJX2puYXdR0gFbQVVfeXFMUHd0ckQ5WG5JamFkRjBPZnZzVzlTc1l2cnptbU9zNU0ySXRicTYwSTZoVlpHbWo1TWhMckxZWnNJWUJEOThSQ2tZLXBXNUF2VTFvR2IxYUlVZDJyUQ?oc=5",
+    "track": "official",
+    "summary_tried": "2026-12-13"
+  },
+  {
+    "date": "2026-12-13",
+    "category": "MRI",
+    "importance": "低",
+    "headline": "「新しい病院に行くたびにMRIを撮らなければならなかったのに」…24日から病院間で撮影履歴を共有 - 매일경제",
+    "summary": "24日から、患者が病院を移って核磁気共鳴画像法（MRI）検査を受ける場合でも、医療機関が他院で撮影した履歴を確認できるようになる。病院間で検査情報を共有し、不要な重複撮影を減らして健康保険財政の流出を防ぐ狙いだ。",
+    "why": "",
+    "source": "매일경제",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE84RnJMTzlvMVJLWktoOW1iemRvY1VkTVhsUFc0Uk53LWRGWHlWSXM4Y3F1QVFHWHdCbXVXVHZHT2hZM0VjLTA0bEFvRmhlR3BBV3c?oc=5",
+    "track": "general",
+    "summary_tried": "2026-12-13"
+  },
+  {
+    "date": "2026-12-13",
     "category": "CT",
     "importance": "低",
     "headline": "大久保病院、CT・MRIの遠隔読影支援体制を導入 - Dellows News",
@@ -2374,30 +2398,6 @@
     "why": "",
     "source": "インナビネット",
     "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBPdjFQRUkyUGhleWJ6VzZzclZCR0JGNS1KTy1EMUo0STV2eWFQYnpRMW1DRDgxY1ZSZ1c5TTB6c2RZYTBnNnA5ZlBTM0sxVEZfdGdRc2pDLXJmdy0yTjBOWWxLLVE?oc=5",
-    "track": "general",
-    "summary_tried": "2026-11-17"
-  },
-  {
-    "date": "2026-11-17",
-    "category": "放射線治療",
-    "importance": "低",
-    "headline": "エレクタ，国内第1号機が導入された高精度放射線治療装置「Elekta Evo」の実機を初公開 - インナビネット",
-    "summary": "エレクタ（株）は，2026年2月に製造販売承認を取得した高精度放射線治療装置「Elekta Evo」を，11月12日（木）〜14日（土）まで開催された日本放射線腫瘍学会第39回学術大会で初公開した。",
-    "why": "",
-    "source": "インナビネット",
-    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8xLUxaZFBLQnpBWDNHWlFNWGNOZUZYZ1BpckJwbW1jSlhDakFMZkFUbXREMmNwRVF0VXBGeUp6U3gyaTF0Vkp3SDJEQUIyb09OTXF2MU85MktaUzRQakkteFZ5M3M?oc=5",
-    "track": "general",
-    "summary_tried": "2026-11-17"
-  },
-  {
-    "date": "2026-11-17",
-    "category": "マンモグラフィ",
-    "importance": "低",
-    "headline": "脳ドックに加え、乳がん検診にも新たな選択肢を - Excite エキサイト",
-    "summary": "",
-    "why": "",
-    "source": "Excite エキサイト",
-    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1CeS00SEM0VHE3RUdOcklRZHY2V2pTYTM4QXVnd05MaElYU0NKUXdSd25Za2FGNzdGZklJb09iX0VWT295SzJEVWFfeGdkUElzTl9qVjFwcTBWZkpEUlZVdl9YN0xTVGVDRWdYQlhjNFJtTWRF?oc=5",
     "track": "general",
     "summary_tried": "2026-11-17"
   }
