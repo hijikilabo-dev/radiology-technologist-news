@@ -1,7 +1,7 @@
 {
- "as_of": "令和８年12月14日現在",
+ "as_of": "令和８年12月15日現在",
  "source": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/kouhatu-iyaku/04_00003.html",
- "checked_at": "2026-12-15T06:11+09:00",
+ "checked_at": "2026-12-15T21:53+09:00",
  "items": [
   {
    "class": "Ｘ線造影剤",
@@ -398,15 +398,43 @@
   {
    "class": "その他の診断用薬（体外診断用医薬品を除く。）",
    "ingredient": "ガドブトロール",
+   "spec": "60.47%10mL1筒",
+   "yj": "7290416G3028",
+   "product": "ガドビスト静注1.0mol/Lシリンジ10mL",
+   "maker": "バイエル薬品",
+   "status": "限定出荷（自社の事情）",
+   "changed": "2026-12-15",
+   "reason": "その他の理由",
+   "outlook": "あり",
+   "new": true,
+   "category": "MRI"
+  },
+  {
+   "class": "その他の診断用薬（体外診断用医薬品を除く。）",
+   "ingredient": "ガドブトロール",
    "spec": "60.47%5mL1筒",
    "yj": "7290416G1025",
    "product": "ガドビスト静注1.0mol/Lシリンジ5mL",
    "maker": "バイエル薬品",
    "status": "限定出荷（自社の事情）",
    "changed": "2026-07-23",
-   "reason": "品質トラブル（製造委託を含む）",
+   "reason": "その他の理由",
    "outlook": "あり",
-   "new": false,
+   "new": true,
+   "category": "MRI"
+  },
+  {
+   "class": "その他の診断用薬（体外診断用医薬品を除く。）",
+   "ingredient": "ガドブトロール",
+   "spec": "60.47%7.5mL1筒",
+   "yj": "7290416G2021",
+   "product": "ガドビスト静注1.0mol/Lシリンジ7.5mL",
+   "maker": "バイエル薬品",
+   "status": "限定出荷（自社の事情）",
+   "changed": "2026-12-15",
+   "reason": "その他の理由",
+   "outlook": "あり",
+   "new": true,
    "category": "MRI"
   },
   {
