@@ -1,6 +1,42 @@
 [
   {
     "date": "2026-12-16",
+    "category": "教育",
+    "importance": "中",
+    "headline": "第5回RI製造研修会のお知らせ",
+    "summary": "",
+    "why": "",
+    "source": "日本核医学会",
+    "url": "https://jsnm.org/archives/10494/",
+    "track": "official",
+    "summary_tried": "2026-12-16"
+  },
+  {
+    "date": "2026-11-17",
+    "category": "検診",
+    "importance": "中",
+    "headline": "eラーニングの推奨環境を掲載しました。",
+    "summary": "低線量CTによる肺がん検診で検出すべき病変に対する読影力向上及び自己研鑽の目的で、WEB上で学習できるeラーニングシステムを構築しました。",
+    "why": "",
+    "source": "日本CT検診学会",
+    "url": "https://www.jscts.org/index.php?page=software_index#d20261117",
+    "track": "official",
+    "summary_tried": "2026-12-16"
+  },
+  {
+    "date": "2026-12-16",
+    "category": "その他",
+    "importance": "低",
+    "headline": "注射液に漂白剤混入容疑、放射線技師を送検 ソウル - Chosunbiz",
+    "summary": "",
+    "why": "",
+    "source": "Chosunbiz",
+    "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcUdFdWxCX2c2UDE3cWNKZGVvVjZZSnFKYUdRZWxCX1JlYm9VOWdZcDJSSWVWT1ZKdlBaM3pLN1dkN0h2UmN0YlM2MUNNbmM1czRsZjRDalFacDF4Tmtkb1FDLUVFbGc0bjFoRFlZSWhySjVzWHlGRFhBcVRZbWRQZA?oc=5",
+    "track": "general",
+    "summary_tried": "2026-12-16"
+  },
+  {
+    "date": "2026-12-16",
     "category": "検診",
     "importance": "中",
     "headline": "［案内板］ 2027 年度からの肺がん CT 検診認定技師制度の変更について（予定）",
@@ -2362,42 +2398,6 @@
     "why": "応募条件と締切を確認しておきましょう。",
     "source": "日本放射線技術学会",
     "url": "https://www.jsrt.or.jp/data/news/70544/",
-    "track": "general",
-    "summary_tried": "2026-11-20"
-  },
-  {
-    "date": "2026-11-20",
-    "category": "学術",
-    "importance": "中",
-    "headline": "［お知らせ-再掲］日本放射線技術学会雑誌の完全電子化に向けた「選択的配布」へのご協力のお願い",
-    "summary": "",
-    "why": "",
-    "source": "日本放射線技術学会",
-    "url": "https://www.jsrt.or.jp/data/news/70552/",
-    "track": "general",
-    "summary_tried": "2026-11-20"
-  },
-  {
-    "date": "2026-11-20",
-    "category": "MRI",
-    "importance": "中",
-    "headline": "RADっていいとも　素敵な仲間とのペンリレー（88）石川 応樹",
-    "summary": "ご縁がつないでくれたMRIの世界このたび「RADっていいとも」の執筆という貴重な機会をいただき、大変光栄に思います。越谷誠和病院の石川 応樹です。",
-    "why": "",
-    "source": "MRIfan.net",
-    "url": "https://mrifan.net/blog/23146",
-    "track": "official",
-    "summary_tried": "2026-11-20"
-  },
-  {
-    "date": "2026-11-20",
-    "category": "安全管理",
-    "importance": "中",
-    "headline": "［お知らせ］第48回東北支部セミナー 乳房班×医療安全班 合同企画『マンモグラフィ検査における受診者対応と医療安全の実践』 - 日本放射線技術学会",
-    "summary": "",
-    "why": "",
-    "source": "日本放射線技術学会",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtcDNqeTVXTDl2Y2UzUkxCU3FGVmVaeHhRejJXTVZ4RlJ1anB0OExncVRCMXZ5UGtkNmdycF8taWhDa096a2RWNjR0enFUWmJw?oc=5",
     "track": "general",
     "summary_tried": "2026-11-20"
   }
