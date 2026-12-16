@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-17T00:30+09:00",
-  "added": 5,
+  "checked_at": "2026-12-17T08:10+09:00",
+  "added": 7,
   "total": 200,
   "sources": {
     "医療機能評価機構": {
@@ -59,7 +59,7 @@
     "愛媛県診療放射線技師会": {
       "listed": 0,
       "picked": 0,
-      "sample": "<!DOCTYPE html> <html lang=\"ja\"> <head> <meta charset=\"utf-8\"> <meta http-equiv=\"X-UA-Compatible\" content=\"IE=8\"> <meta name=\"viewport\" content=\"width=device-width\"> <title>愛媛県診療放射線技師会 | 愛媛県診療放射線技師会の公式HPです</title> <!--[if lt IE 9]> <script src=\"http://ie7-js.googlecode.com/svn/version/2.1(beta4)/IE9.js\"></script> <![endif]--> <script src=\"https://ehimeart.com/site/wp-content/themes/eart/js/device.js?v=1797434944\"></script> <link rel=\"stylesheet\" media=\"all\" href=\"https://ehimeart.com/site/wp-content/themes/eart/style.css?v=1797434944\"> <link rel=\"stylesheet\" media=\"screen and (max-width:767px)\" href=\"https://ehimeart.com/site/wp-content/themes/eart/st",
+      "sample": "<!DOCTYPE html> <html lang=\"ja\"> <head> <meta charset=\"utf-8\"> <meta http-equiv=\"X-UA-Compatible\" content=\"IE=8\"> <meta name=\"viewport\" content=\"width=device-width\"> <title>愛媛県診療放射線技師会 | 愛媛県診療放射線技師会の公式HPです</title> <!--[if lt IE 9]> <script src=\"http://ie7-js.googlecode.com/svn/version/2.1(beta4)/IE9.js\"></script> <![endif]--> <script src=\"https://ehimeart.com/site/wp-content/themes/eart/js/device.js?v=1797462540\"></script> <link rel=\"stylesheet\" media=\"all\" href=\"https://ehimeart.com/site/wp-content/themes/eart/style.css?v=1797462540\"> <link rel=\"stylesheet\" media=\"screen and (max-width:767px)\" href=\"https://ehimeart.com/site/wp-content/themes/eart/st",
       "last_ok": "2026-11-28",
       "failing_since": "2026-11-28",
       "failing_days": 20,
@@ -172,11 +172,11 @@
       "last_ok": "2026-12-17"
     },
     "日本放射線技術学会雑誌": {
-      "feed_entries": 3,
-      "rss_items": 3,
-      "contents_items": 6,
-      "listed": 6,
-      "added": 0,
+      "feed_entries": 4,
+      "rss_items": 4,
+      "contents_items": 2,
+      "listed": 4,
+      "added": 2,
       "last_ok": "2026-12-17"
     },
     "日本消化器がん検診学会雑誌": {
@@ -190,16 +190,18 @@
     "日本乳癌検診学会誌": {
       "feed_entries": 0,
       "rss_items": 0,
-      "contents_items": 29,
-      "listed": 29,
+      "listed": 0,
+      "warning": "目次: HTTP Error 502: Bad Gateway",
+      "empty_ok": true,
       "added": 0,
       "last_ok": "2026-12-17"
     },
     "日本磁気共鳴医学会雑誌": {
       "feed_entries": 0,
       "rss_items": 0,
-      "contents_items": 13,
-      "listed": 13,
+      "listed": 0,
+      "warning": "目次: HTTP Error 502: Bad Gateway",
+      "empty_ok": true,
       "added": 0,
       "last_ok": "2026-12-17"
     },
@@ -222,8 +224,9 @@
     "医用画像情報学会雑誌": {
       "feed_entries": 0,
       "rss_items": 0,
-      "contents_items": 5,
-      "listed": 5,
+      "listed": 0,
+      "warning": "目次: HTTP Error 502: Bad Gateway",
+      "empty_ok": true,
       "added": 0,
       "last_ok": "2026-12-17"
     },
@@ -252,8 +255,8 @@
       "last_ok": "2026-12-17"
     },
     "要約": {
-      "tried": 2,
-      "filled": 1,
+      "tried": 4,
+      "filled": 4,
       "remaining": 0
     },
     "香川県技師会の予定表": {

@@ -1,6 +1,24 @@
 {
- "checked_at": "2026-12-17T00:29+09:00",
+ "checked_at": "2026-12-17T08:09+09:00",
  "items": [
+  {
+   "journal": "日本放射線技術学会雑誌",
+   "title": "体動補正を用いた脳腫瘍chemical exchange saturation transfer magnetic resonance imagingにおける測定値の空間的安定性に関する検討",
+   "url": "https://doi.org/10.6009/jjrt.27-1724",
+   "published": "2026-12-17",
+   "authors": "白石 泰宏,井上 明宏,三好 光晴,瀧本 佳広,渕辺 章太郎,徳永 茉菜美,大元 謙二",
+   "added": "2026-12-17",
+   "category": "MRI"
+  },
+  {
+   "journal": "日本放射線技術学会雑誌",
+   "title": "診療放射線技師による静脈路確保のタスクシェア導入過程におけるGd-EOB-DTPA肝臓MRIの検査中断時間の推移",
+   "url": "https://doi.org/10.6009/jjrt.27-1721",
+   "published": "2026-12-17",
+   "authors": "伊地知 哲也,加藤 伸一,三尾 素平,谷 憲樹,益元 智也,富永 雅也,中村 美咲,坂田 蓮弥,河原 優菜,松崎 通孝",
+   "added": "2026-12-17",
+   "category": "職能"
+  },
   {
    "journal": "日本放射線技術学会雑誌",
    "title": "診療放射線技師養成課程におけるコミュニケーション教育の制度的変遷と位置づけ",
