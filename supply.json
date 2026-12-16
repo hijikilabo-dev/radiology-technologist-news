@@ -1,7 +1,7 @@
 {
- "as_of": "令和８年12月15日現在",
+ "as_of": "令和８年12月16日現在",
  "source": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/kouhatu-iyaku/04_00003.html",
- "checked_at": "2026-12-16T19:14+09:00",
+ "checked_at": "2026-12-17T00:29+09:00",
  "items": [
   {
    "class": "Ｘ線造影剤",
@@ -406,7 +406,7 @@
    "changed": "2026-12-15",
    "reason": "その他の理由",
    "outlook": "あり",
-   "new": true,
+   "new": false,
    "category": "MRI"
   },
   {
@@ -420,7 +420,7 @@
    "changed": "2026-07-23",
    "reason": "その他の理由",
    "outlook": "あり",
-   "new": true,
+   "new": false,
    "category": "MRI"
   },
   {
@@ -434,7 +434,7 @@
    "changed": "2026-12-15",
    "reason": "その他の理由",
    "outlook": "あり",
-   "new": true,
+   "new": false,
    "category": "MRI"
   },
   {
