@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-16T09:34+09:00",
-  "added": 5,
+  "checked_at": "2026-12-16T16:46+09:00",
+  "added": 10,
   "total": 200,
   "sources": {
     "医療機能評価機構": {
@@ -12,7 +12,7 @@
       "last_ok": "2026-12-16"
     },
     "日本放射線技術学会": {
-      "listed": 56,
+      "listed": 60,
       "picked": 5,
       "last_ok": "2026-12-16"
     },
@@ -27,7 +27,7 @@
       "last_ok": "2026-12-16"
     },
     "厚生労働省": {
-      "listed": 127,
+      "listed": 141,
       "picked": 1,
       "last_ok": "2026-12-16"
     },
@@ -59,7 +59,7 @@
     "愛媛県診療放射線技師会": {
       "listed": 0,
       "picked": 0,
-      "sample": "<!DOCTYPE html> <html lang=\"ja\"> <head> <meta charset=\"utf-8\"> <meta http-equiv=\"X-UA-Compatible\" content=\"IE=8\"> <meta name=\"viewport\" content=\"width=device-width\"> <title>愛媛県診療放射線技師会 | 愛媛県診療放射線技師会の公式HPです</title> <!--[if lt IE 9]> <script src=\"http://ie7-js.googlecode.com/svn/version/2.1(beta4)/IE9.js\"></script> <![endif]--> <script src=\"https://ehimeart.com/site/wp-content/themes/eart/js/device.js?v=1797381117\"></script> <link rel=\"stylesheet\" media=\"all\" href=\"https://ehimeart.com/site/wp-content/themes/eart/style.css?v=1797381117\"> <link rel=\"stylesheet\" media=\"screen and (max-width:767px)\" href=\"https://ehimeart.com/site/wp-content/themes/eart/st",
+      "sample": "<!DOCTYPE html> <html lang=\"ja\"> <head> <meta charset=\"utf-8\"> <meta http-equiv=\"X-UA-Compatible\" content=\"IE=8\"> <meta name=\"viewport\" content=\"width=device-width\"> <title>愛媛県診療放射線技師会 | 愛媛県診療放射線技師会の公式HPです</title> <!--[if lt IE 9]> <script src=\"http://ie7-js.googlecode.com/svn/version/2.1(beta4)/IE9.js\"></script> <![endif]--> <script src=\"https://ehimeart.com/site/wp-content/themes/eart/js/device.js?v=1797407053\"></script> <link rel=\"stylesheet\" media=\"all\" href=\"https://ehimeart.com/site/wp-content/themes/eart/style.css?v=1797407053\"> <link rel=\"stylesheet\" media=\"screen and (max-width:767px)\" href=\"https://ehimeart.com/site/wp-content/themes/eart/st",
       "last_ok": "2026-11-28",
       "failing_since": "2026-11-28",
       "failing_days": 19,
@@ -96,13 +96,14 @@
       "last_ok": "2026-12-16"
     },
     "日本IVR学会": {
-      "listed": 10,
-      "picked": 0,
-      "last_ok": "2026-12-16"
+      "error": "URLError: <urlopen error timed out>",
+      "last_ok": "2026-12-16",
+      "failing_since": "2026-12-16",
+      "failing_days": 1
     },
     "日本超音波医学会": {
       "listed": 10,
-      "picked": 1,
+      "picked": 3,
       "last_ok": "2026-12-16"
     },
     "日本核医学技術学会": {
@@ -188,17 +189,17 @@
       "last_ok": "2026-12-16"
     },
     "日本乳癌検診学会誌": {
-      "feed_entries": 0,
-      "rss_items": 0,
       "contents_items": 29,
       "listed": 29,
+      "warning": "RSS: HTTP Error 502: Bad Gateway",
       "added": 0,
       "last_ok": "2026-12-16"
     },
     "日本磁気共鳴医学会雑誌": {
+      "feed_entries": 0,
+      "rss_items": 0,
       "contents_items": 13,
       "listed": 13,
-      "warning": "RSS: HTTP Error 502: Bad Gateway",
       "added": 0,
       "last_ok": "2026-12-16"
     },
@@ -206,7 +207,7 @@
       "feed_entries": 12,
       "rss_items": 11,
       "listed": 11,
-      "warning": "目次: [Errno 104] Connection reset by peer",
+      "warning": "目次: HTTP Error 502: Bad Gateway",
       "added": 0,
       "last_ok": "2026-12-16"
     },
@@ -229,9 +230,8 @@
     "Medical Imaging Technology": {
       "feed_entries": 0,
       "rss_items": 0,
-      "listed": 0,
-      "warning": "目次: [Errno 104] Connection reset by peer",
-      "empty_ok": true,
+      "contents_items": 11,
+      "listed": 11,
       "added": 0,
       "last_ok": "2026-12-16"
     },
@@ -252,8 +252,8 @@
       "last_ok": "2026-12-16"
     },
     "要約": {
-      "tried": 2,
-      "filled": 1,
+      "tried": 5,
+      "filled": 4,
       "remaining": 0
     },
     "香川県技師会の予定表": {

@@ -1,6 +1,66 @@
 [
   {
     "date": "2026-12-16",
+    "category": "検診",
+    "importance": "中",
+    "headline": "［案内板］ 2027 年度からの肺がん CT 検診認定技師制度の変更について（予定）",
+    "summary": "NPO 法人 肺がん CT 検診認定機構では、 診療放射線技師の受験機会の拡大と、 低線量 CT 肺がん検診の質の向上および均てん化を目的として、 2027 年度からの認定制度の変更に向けた準備を進めています。",
+    "why": "",
+    "source": "日本放射線技術学会",
+    "url": "https://www.jsrt.or.jp/data/news/70977/",
+    "track": "official",
+    "summary_tried": "2026-12-16"
+  },
+  {
+    "date": "2026-12-16",
+    "category": "学術",
+    "importance": "中",
+    "headline": "［お知らせ］学会事務局の年末年始休暇について",
+    "summary": "",
+    "why": "",
+    "source": "日本放射線技術学会",
+    "url": "https://www.jsrt.or.jp/data/news/70969/",
+    "track": "general",
+    "summary_tried": "2026-12-16"
+  },
+  {
+    "date": "2026-12-16",
+    "category": "超音波",
+    "importance": "中",
+    "headline": "第6回工藤賞募集",
+    "summary": "第6回工藤賞の募集要項を公開いたしました。 詳細は以下資料をご確認ください。 第6回工藤賞募集のお知らせ 工藤…",
+    "why": "",
+    "source": "日本超音波医学会",
+    "url": "https://www.jsum.or.jp/members/news/20261216-2/?utm_source=rss&utm_medium=rss&utm_campaign=20261216-2",
+    "track": "general",
+    "summary_tried": "2026-12-16"
+  },
+  {
+    "date": "2026-12-16",
+    "category": "超音波",
+    "importance": "中",
+    "headline": "【ご注意ください】超音波検査士資格更新に伴う領収書依頼について",
+    "summary": "現在、事務局に領収書発行のご依頼が多く寄せられているため、通常よりも発行までにお時間を多く頂戴しております。誠…",
+    "why": "自分や施設が対象か確認し、申請の期限と必要な単位・書類を確認しておきましょう。",
+    "source": "日本超音波医学会",
+    "url": "https://www.jsum.or.jp/members/news/20261216/?utm_source=rss&utm_medium=rss&utm_campaign=20261216",
+    "track": "general",
+    "summary_tried": "2026-12-16"
+  },
+  {
+    "date": "2026-12-16",
+    "category": "AI",
+    "importance": "低",
+    "headline": "戦略17分野『AI・ロボティクス先端医療』関連企業データベースの特設サイトを公開 手術支援ロボットの鉗子から画像診断AIの開発用データまで調査 - 株式会社Lister - PR TIMES",
+    "summary": "株式会社Listerのプレスリリース（2026年12月16日 10時40分）戦略17分野『AI・ロボティクス先端医療』関連企業データベースの特設サイトを公開 手術支援ロボットの鉗子から画像診断AIの開発用データまで調査 - 株式会社Lister…",
+    "why": "",
+    "source": "PR TIMES",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5mLUlSR2FuQi1EUEFaTkdnMXhyRlVEMjJNLWVvd2w2aExSeTZLejVrT0pzQXN6U2FpeUFBT0cycGxyT2tZUGM5WFBLVzFxQXVVWU1Xd1dIQnRUUG1McnFqMEMtcEhyZG8wV2c?oc=5",
+    "track": "general",
+    "summary_tried": "2026-12-16"
+  },
+  {
+    "date": "2026-12-16",
     "category": "MRI",
     "importance": "低",
     "headline": "MRI大国なのに、なぜ検査を待たされるのか…高額医療機器シェアが赤字病院を救う可能性 - ビジネスジャーナル",
@@ -2340,65 +2400,5 @@
     "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBtcDNqeTVXTDl2Y2UzUkxCU3FGVmVaeHhRejJXTVZ4RlJ1anB0OExncVRCMXZ5UGtkNmdycF8taWhDa096a2RWNjR0enFUWmJw?oc=5",
     "track": "general",
     "summary_tried": "2026-11-20"
-  },
-  {
-    "date": "2026-11-20",
-    "category": "学術",
-    "importance": "中",
-    "headline": "［お知らせ］2026年度 近畿支部 超基礎講座 - 日本放射線技術学会",
-    "summary": "",
-    "why": "",
-    "source": "日本放射線技術学会",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5xbVowRERfbXFZaXZ6U3JqcjBmc05TdTBtYktJT2U0dUVDc1dPTGRmSDNoNl9ZNWJkWFh1MUs0VmJqbzBWNjBXNHR2R09jRUpW?oc=5",
-    "track": "general",
-    "summary_tried": "2026-11-20"
-  },
-  {
-    "date": "2026-11-20",
-    "category": "学術",
-    "importance": "中",
-    "headline": "［お知らせ］第3回若手研究支援フォーラム - 日本放射線技術学会",
-    "summary": "",
-    "why": "",
-    "source": "日本放射線技術学会",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE93NXk3X3BEVnFSZUpXcXJRWkdlX3hHTTFiN0hFNHhQek9VNVlVbGtwLWVUYWFhWmpfdUxfQ2VhNEN6RWVTX0ctNTdIOUd0NHlO?oc=5",
-    "track": "general",
-    "summary_tried": "2026-11-20"
-  },
-  {
-    "date": "2026-11-20",
-    "category": "教育",
-    "importance": "中",
-    "headline": "［お知らせ］2026年度 第5回関東RT研究会 実機型セミナー - 日本放射線技術学会",
-    "summary": "",
-    "why": "",
-    "source": "日本放射線技術学会",
-    "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1JcmpldS1zTnB0RGZPeHlmeXp4alNRZHNIRklpbDlndVlKbzJLaDdKa21WX0p3WXRPYmhuUG5jOTJ6WVhsczZobjRydlU3Z0xD?oc=5",
-    "track": "general",
-    "summary_tried": "2026-11-20"
-  },
-  {
-    "date": "2026-11-19",
-    "category": "AI",
-    "importance": "低",
-    "headline": "Imagen、放射線科医とAI分野向けの成長資金として1億ドル超を調達 - Unite.AI",
-    "summary": "Imagen Technologiesは2026年11月18日、2026年に成長資金として1億ドル超を調達し、AIモデルの学習に使用する追加の画像検査データ最大1億5,000万件への権利を確保したと発表した。",
-    "why": "",
-    "source": "Unite.AI",
-    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdEJFLUV6a3BiNi1yWWFWS01HSjZQOVN4UmdYbDNQOGg0YXNoZ1dVV3VQV1BSdHB6MDhRSGNOU3NJSU9vNmJLTDVtS3FwNDVaaHJfblRYODRoYlpjTG8tT1JtU3R4dlZpZks0VER2ZUQzeGJJcExXV215TTBtLTlxcS1TT0p5YUdaLURJbFlFd2FSTlFX?oc=5",
-    "track": "official",
-    "summary_tried": "2026-11-19"
-  },
-  {
-    "date": "2026-11-17",
-    "category": "検診",
-    "importance": "中",
-    "headline": "eラーニングの推奨環境を掲載しました。",
-    "summary": "低線量CTによる肺がん検診で検出すべき病変に対する読影力向上及び自己研鑽の目的で、WEB上で学習できるeラーニングシステムを構築しました。",
-    "why": "",
-    "source": "日本CT検診学会",
-    "url": "https://www.jscts.org/index.php?page=software_index#d20261117",
-    "track": "official",
-    "summary_tried": "2026-11-19"
   }
 ]
