@@ -1,6 +1,30 @@
 [
   {
     "date": "2026-12-16",
+    "category": "その他",
+    "importance": "低",
+    "headline": "「院長に不満」患者用注射液に漂白剤、診療放射線技師を身柄送致 - 조선일보",
+    "summary": "",
+    "why": "",
+    "source": "조선일보",
+    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNTldvcVlmQktDa3hMTmk4SFhZNGF5amc3R3ZBS1h5MlhHU1ZjNV83VzRQaE11UG1WclRydnZJQW5GNGQ2U0w3cnNFNmdUMVU2YmtmdlN0N3Nfd3FVemZZZ3RuZ1puRm5zb1NtYnR0S3FDcllJeHZVOVNIUGdINzRYWlV4YlVKMXBZdU41M2xn?oc=5",
+    "track": "official",
+    "summary_tried": "2026-12-16"
+  },
+  {
+    "date": "2026-12-16",
+    "category": "検診",
+    "importance": "低",
+    "headline": "レビー小体型認知症研究の第一人者が「バリウム検査」を疑問視する理由　「胃がんの有無を調べるなら、より早く確実な胃カメラ検査を受けます」 - ｄメニューニュース",
+    "summary": "処方された薬を漫然と飲んでいて大丈夫か──そんな悩みに対して、ひとつの指標になるのが、他ならぬ薬を処…",
+    "why": "",
+    "source": "ｄメニューニュース",
+    "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNUnV2NXNnZWNLTk9zLWdqZ3JFTE9vV1VYN2FLYkwyNk9ZMmhfZkJPb295QmRMaG9GT0hTTmFKODlpWTR4OFBfZUR5S2h4d1NwQmk3R2czYUZkdjRBTGg4bDgxeVNlZzk0U3N5R3BEdDNiOGZEdGlRSWpIUDF4LWxtTUpqQzhoSF9QYjNFV3BxQdIBggFBVV95cUxPQVpnTWtuU2laVndSZ0VHSTNhTkFPS3k2QVZQVmY1MFN1VDVnNDNtOV9MRzR4LTdLdzJrV3laR3pqdFZqcDlrWFVjMmQ0eWhnNUZ6Smw0YVFBdUZMc1ZwaDAyMUNzWldVekNQcFF3MWhENmVmQkoydWVHVURQU0I4MEdR?oc=5",
+    "track": "general",
+    "summary_tried": "2026-12-16"
+  },
+  {
+    "date": "2026-12-16",
     "category": "教育",
     "importance": "中",
     "headline": "第5回RI製造研修会のお知らせ",
@@ -2374,30 +2398,6 @@
     "why": "",
     "source": "日本放射線技術学会",
     "url": "https://www.jsrt.or.jp/data/news/70540/",
-    "track": "general",
-    "summary_tried": "2026-11-20"
-  },
-  {
-    "date": "2026-11-20",
-    "category": "その他",
-    "importance": "中",
-    "headline": "［お知らせ］2027・2028年度監事候補者定数選出選挙 結果報告",
-    "summary": "",
-    "why": "応募条件と締切を確認しておきましょう。",
-    "source": "日本放射線技術学会",
-    "url": "https://www.jsrt.or.jp/data/news/70546/",
-    "track": "general",
-    "summary_tried": "2026-11-20"
-  },
-  {
-    "date": "2026-11-20",
-    "category": "その他",
-    "importance": "中",
-    "headline": "［お知らせ］2027・2028年度理事候補者定数選出選挙 結果報告",
-    "summary": "",
-    "why": "応募条件と締切を確認しておきましょう。",
-    "source": "日本放射線技術学会",
-    "url": "https://www.jsrt.or.jp/data/news/70544/",
     "track": "general",
     "summary_tried": "2026-11-20"
   }
