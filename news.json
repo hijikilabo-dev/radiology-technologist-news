@@ -1,5 +1,29 @@
 [
   {
+    "date": "2026-12-16",
+    "category": "MRI",
+    "importance": "低",
+    "headline": "MRI大国なのに、なぜ検査を待たされるのか…高額医療機器シェアが赤字病院を救う可能性 - ビジネスジャーナル",
+    "summary": "人口当たりMRI台数が世界有数の日本で検査待ちが起きる背景には、医療機関間の空き枠未共有や放射線科医不足がある。",
+    "why": "",
+    "source": "ビジネスジャーナル",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1fVl9kOGdrYkZqejBnSDNaQ2EwUzllZ0pqMVFESDVXOV9JWWd6NHNUX3NPUVFKUjZCd004MFR6TzJSSURGd3hYd3FVTDk2MVdBT3lUNGJSNGpCX1k?oc=5",
+    "track": "general",
+    "summary_tried": "2026-12-16"
+  },
+  {
+    "date": "2026-12-16",
+    "category": "マンモグラフィ",
+    "importance": "低",
+    "headline": "マンモグラフィ陰性でもAIで高リスク判定、追加MRIが有効／Lancet｜CareNet.com - CareNet.com",
+    "summary": "",
+    "why": "",
+    "source": "CareNet.com",
+    "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5qX1BFVDVVUTBwMVl1a2lnZjRwZmN5bEdUZGpPU2todVJNX2EzQUNiWktrM0VHSllqRWtmOGlBVy1VM3RpRjdXTldFNDBoclJGaEV0RTdiN0djOGhvRm9n?oc=5",
+    "track": "general",
+    "summary_tried": "2026-12-16"
+  },
+  {
     "date": "2026-07-23",
     "category": "安全管理",
     "importance": "高",
@@ -2374,30 +2398,6 @@
     "why": "",
     "source": "日本CT検診学会",
     "url": "https://www.jscts.org/index.php?page=software_index#d20261117",
-    "track": "official",
-    "summary_tried": "2026-11-19"
-  },
-  {
-    "date": "2026-11-19",
-    "category": "超音波",
-    "importance": "中",
-    "headline": "医用超音波の基礎（連載第5回/全10回）",
-    "summary": "聴こえない音が視えてくる！ 音で診るエコー装置のなぜ？どうして？？ 医用超音波の基礎 Vol. 5 「アーチフ…",
-    "why": "",
-    "source": "日本超音波医学会",
-    "url": "https://www.jsum.or.jp/members/news/20261119/?utm_source=rss&utm_medium=rss&utm_campaign=20261119",
-    "track": "general",
-    "summary_tried": "2026-11-19"
-  },
-  {
-    "date": "2026-11-18",
-    "category": "MRI",
-    "importance": "中",
-    "headline": "CMRカンファレンス ～Gd造影剤の新たな選択肢～",
-    "summary": "",
-    "why": "",
-    "source": "MRIfan.net",
-    "url": "https://mrifan.net/blog/23290",
     "track": "official",
     "summary_tried": "2026-11-19"
   }
