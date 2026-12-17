@@ -1,7 +1,7 @@
 {
- "as_of": "令和８年12月16日現在",
+ "as_of": "令和８年12月17日現在",
  "source": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/kouhatu-iyaku/04_00003.html",
- "checked_at": "2026-12-17T12:21+09:00",
+ "checked_at": "2026-12-17T20:04+09:00",
  "items": [
   {
    "class": "Ｘ線造影剤",
@@ -365,6 +365,48 @@
    "reason": "製造トラブル（製造委託を含む）",
    "outlook": "未定",
    "new": false,
+   "category": "CT"
+  },
+  {
+   "class": "Ｘ線造影剤",
+   "ingredient": "イオパミドール",
+   "spec": "61.24%50mL1筒",
+   "yj": "7219412G2117",
+   "product": "イオパミドール300注シリンジ50mL「F」",
+   "maker": "富士製薬工業",
+   "status": "限定出荷（他社品の影響）",
+   "changed": "2026-12-17",
+   "reason": "需要増",
+   "outlook": "未定",
+   "new": true,
+   "category": "CT"
+  },
+  {
+   "class": "Ｘ線造影剤",
+   "ingredient": "イオパミドール",
+   "spec": "75.52%50mL1筒",
+   "yj": "7219412P1099",
+   "product": "イオパミドール370注シリンジ50mL「F」",
+   "maker": "富士製薬工業",
+   "status": "限定出荷（他社品の影響）",
+   "changed": "2026-12-17",
+   "reason": "需要増",
+   "outlook": "未定",
+   "new": true,
+   "category": "CT"
+  },
+  {
+   "class": "Ｘ線造影剤",
+   "ingredient": "イオパミドール",
+   "spec": "75.52%65mL1筒",
+   "yj": "7219412P3075",
+   "product": "イオパミドール370注シリンジ65mL「F」",
+   "maker": "富士製薬工業",
+   "status": "限定出荷（他社品の影響）",
+   "changed": "2026-12-17",
+   "reason": "需要増",
+   "outlook": "未定",
+   "new": true,
    "category": "CT"
   },
   {
