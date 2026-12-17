@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-11-21",
+    "category": "CT",
+    "importance": "中",
+    "headline": "【1/23】CTテクノロジー福山セミナーのご案内",
+    "summary": "２０２７年１月２３日（土曜） 福山医療センター にて 第２２回ＣＴテクノロジー福山セミナー が開催されます。",
+    "why": "",
+    "source": "岡山県診療放射線技師会",
+    "url": "https://www.oart.jp/2026/11/21/%e3%80%901-23%e3%80%91ct%e3%83%86%e3%82%af%e3%83%8e%e3%83%ad%e3%82%b8%e3%83%bc%e7%a6%8f%e5%b1%b1%e3%82%bb%e3%83%9f%e3%83%8a%e3%83%bc%e3%81%ae%e3%81%94%e6%a1%88%e5%86%85/",
+    "track": "official",
+    "summary_tried": "2026-12-17"
+  },
+  {
     "date": "2026-12-17",
     "category": "AI",
     "importance": "中",
@@ -2387,18 +2399,6 @@
     "source": "Unite.AI",
     "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNY0gyLVNUUVFaRWNnRXZYOHpOSVR4bWkyQnRJNlFtMjd6eXd2VkZrc19zSko2dEd6TTZ0UjZhWEctbDRwV3l0V0dVWWhRMF9DWE8yekRDSDhjLWhvNnB5aEg2R1dDejUyQU5uSzlQSHB6bV9hR1MxdkxWYkZ0dlFsRlV0U2paN2xrV25sanY1RmpVOWNtQjRV?oc=5",
     "track": "official",
-    "summary_tried": "2026-11-23"
-  },
-  {
-    "date": "2026-11-23",
-    "category": "マンモグラフィ",
-    "importance": "低",
-    "headline": "寄付・寄贈＝乳がん検診促進へ 県協議会に３０万円 香川ヤクルト販売 - 47NEWS",
-    "summary": "乳がん検診の受診を促す「ピンクリボン運動」を支援するため、香川ヤクルト販売（高松市、岩田弘司会長） ...",
-    "why": "",
-    "source": "47NEWS",
-    "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE95MENxU1NrcDM3SGVsajNRZTBkQTFSeHhlcTJxbEZHaFdycWQwTm9kNVFwTEZ4cmhUdE1yYUxseU1QTlpRaGpUb2NaTQ?oc=5",
-    "track": "general",
     "summary_tried": "2026-11-23"
   }
 ]

@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-17T08:10+09:00",
+ "checked_at": "2026-12-17T09:42+09:00",
  "items": [
   {
    "title": "第30回MR実践・先端講座開催のお知らせ",
@@ -192,6 +192,19 @@
    "apply_start": "2026-12-08",
    "apply_end": "2027-01-31",
    "place": "大阪府"
+  },
+  {
+   "title": "第11回佐賀MRI研究会開催のお知らせ",
+   "url": "https://plaza.umin.ac.jp/~JMRTS/dl/sagaMR11kai.pdf",
+   "kind": "JMRTS",
+   "status": "",
+   "event_start": "2027-02-19",
+   "event_end": "2027-02-19",
+   "apply_start": "",
+   "apply_end": "",
+   "place": "佐賀",
+   "category": "MRI",
+   "source": "日本磁気共鳴専門技術者認定機構"
   },
   {
    "title": "2026年度 放射線被ばく相談員ナイトセミナー",
