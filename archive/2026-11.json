@@ -1,5 +1,17 @@
 [
  {
+  "date": "2026-11-25",
+  "category": "マンモグラフィ",
+  "importance": "中",
+  "headline": "リキッドバイオプシー等を用いた「乳がん早期発見」に関する 広告等の表示について",
+  "summary": "日本乳癌学会は日本乳癌検診学会とともに、リキッドバイオプシー等を用いた「乳がん早期発見」に関する広告等の表示に関する見解をとりまとめ、共同で公表いたしましたのでお知らせいたします。",
+  "why": "",
+  "source": "日本乳癌学会",
+  "url": "https://www.jbcs.gr.jp/modules/info/index.php?content_id=318",
+  "track": "general",
+  "summary_tried": "2026-11-25"
+ },
+ {
   "date": "2026-11-24",
   "category": "検診",
   "importance": "中",
@@ -118,6 +130,64 @@
   "url": "https://www.med-safe.jp/pdf/med-safe_225.pdf",
   "track": "official",
   "summary_tried": "2026-11-24"
+ },
+ {
+  "date": "2026-11-24",
+  "category": "検診",
+  "importance": "低",
+  "headline": "「乳癌MRI検診は高コスト」は本当か 癌1例発見当たりの費用から再考 - 日経メディカル",
+  "summary": "非造影乳房MRI検診は、乳癌検診の新たな選択肢となる可能性がある──。第36回日本乳癌検診学会学術総会（会期：2026年11月6～7日、開催地：札幌市中央区）において、高原クリニックイノベーティブスキャン（東京都世田谷区）院長の高原太郎氏が、非造影乳房MRIの「癌1例を発見するた…",
+  "why": "",
+  "source": "日経メディカル",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA4VHhNb3dNWDVmaU9ReHpVbGp2azZaeXRqX0RYY2tqdzNOYlpfSFIzRHJJTHdxT0xqTlNRWlByU1hyS09UbFUxMmJ6OGRfQldiVjFySlRoYXBDMlFRWm95VEhDUWJWYldLdk0zZzRzdEh6RTJjYnhackJjSjQ4NEk?oc=5",
+  "track": "general",
+  "summary_tried": "2026-11-25"
+ },
+ {
+  "date": "2026-11-24",
+  "category": "放射線治療",
+  "importance": "低",
+  "headline": "広島で放射線治療学ぶ研修始まる 9カ国の医師ら参加 - 47NEWS",
+  "summary": "海外の医師や放射線技師が被爆地で先進的な放射線治療を学ぶ研修が24日、広島市東区の広島がん高精度放射線治療センターで始まった。モンゴルやトルコなど9カ国の13人がさまざまながんについて日本での実例を ...",
+  "why": "",
+  "source": "47NEWS",
+  "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9RNFlJY0VveWx4U1Yxam94bkdSeXFkMVhqM1pKbEpWcGFjUHh0enctYmJuQzNrYXhndFFYNHA2bEV6dF9qTWh0b3pxRQ?oc=5",
+  "track": "general",
+  "summary_tried": "2026-11-25"
+ },
+ {
+  "date": "2026-11-24",
+  "category": "安全管理",
+  "importance": "高",
+  "headline": "医療機器の回収(クラスII)：(1)PET/CT装置 uMI Panvivo (2)PET/CT装置 ClariTom uMI 550(X線CT組合せ型ポジトロンCT装置)",
+  "summary": "United Imaging Healthcare Japan株式会社",
+  "why": "自施設に該当する機器・薬剤がないか確認しておきましょう。",
+  "source": "PMDA",
+  "url": "https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13054",
+  "track": "official"
+ },
+ {
+  "date": "2026-11-24",
+  "category": "安全管理",
+  "importance": "高",
+  "headline": "医療機器の回収(クラスII)：(1)インテグリス アルーラ フラットディテクター (2)血管造影X線診断装置 Azurion(据置型デジタル式循環器用X線透視診断装置)",
+  "summary": "株式会社フィリップス・ジャパン",
+  "why": "自施設に該当する機器・薬剤がないか確認しておきましょう。",
+  "source": "PMDA",
+  "url": "https://www.info.pmda.go.jp/rgo/MainServlet?recallno=2-13053",
+  "track": "official"
+ },
+ {
+  "date": "2026-11-24",
+  "category": "その他",
+  "importance": "低",
+  "headline": "【約9万8000回再生】放射線技師の女性が1年間のダイエットで“79kgから61kg”に。ヘアメイクで明るい笑顔に変身（LIMO） - Yahoo!ニュース",
+  "summary": "美容師の@ryudo_matsukawaさんのYouTubeチャンネル「マツカワリュウドウBASSARIヘアチャンネル」で、放射線技師の女性がダイエットとヘアメイクに挑戦した動画が注目を集めています…",
+  "why": "",
+  "source": "Yahoo!ニュース",
+  "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzRWtCS2REYmpWQ3hGZzlqVGhOWU9NUy05OV9KS3JVYVNuVlZqa2Eydk1ZWWtyNjhYc0RLMmdoSkFDSTN2SkxkekM0dElrX2s1d2M0OHBGbXo2N3liWDMzWkU5YlQ1YnB5R19lRE9FWEtoZkRnVWtYRzFieUJGTDg?oc=5",
+  "track": "general",
+  "summary_tried": "2026-11-25"
  },
  {
   "date": "2026-11-23",

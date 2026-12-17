@@ -1,6 +1,24 @@
 {
- "checked_at": "2026-12-17T20:04+09:00",
+ "checked_at": "2026-12-18T05:42+09:00",
  "items": [
+  {
+   "journal": "日本磁気共鳴医学会雑誌",
+   "title": "MRIにおけるインシデントの定量評価法の検討",
+   "url": "https://doi.org/10.2463/jjmrm.2026-1889",
+   "published": "2026-12-18",
+   "authors": "𡈽井 司,秦 博文,上山 毅",
+   "added": "2026-12-18",
+   "category": "MRI"
+  },
+  {
+   "journal": "超音波検査技術",
+   "title": "大学生男子アスリートのALT高値例に対する超音波による肝脂肪化の直接評価",
+   "url": "https://doi.org/10.11272/jss.471",
+   "published": "2026-12-18",
+   "authors": "藤原 美子,畑中 徳子,黒田 久子,福岡 知也,嶋田 昌司,上岡 樹生",
+   "added": "2026-12-18",
+   "category": "超音波"
+  },
   {
    "journal": "日本放射線技術学会雑誌",
    "title": "体動補正を用いた脳腫瘍chemical exchange saturation transfer magnetic resonance imagingにおける測定値の空間的安定性に関する検討",
