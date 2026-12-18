@@ -1,5 +1,65 @@
 [
  {
+  "date": "2026-11-26",
+  "category": "超音波",
+  "importance": "中",
+  "headline": "2027・2028年 中部地区代議員の投票選挙について",
+  "summary": "",
+  "why": "",
+  "source": "日本超音波検査学会",
+  "url": "https://www.jss.org/news/society/n261126-2/",
+  "track": "general",
+  "summary_tried": "2026-11-26"
+ },
+ {
+  "date": "2026-11-26",
+  "category": "マンモグラフィ",
+  "importance": "低",
+  "headline": "乳がん検診、AIが先に画像判定｜英国で66万人規模の比較試験 - CRYPTO TIMES",
+  "summary": "英国で乳がん検診のマンモグラフィー（乳房X線撮影）の2回目のチェックをAIが担えるかを検証する臨床試験「EDITH」が始まりました。 英国立健康・医療研究機構（NIHR）のケンブリッジ拠点は、ケンブリッジシャー州の女性が最初の参加者として登録されたと発表。",
+  "why": "",
+  "source": "CRYPTO TIMES",
+  "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5pOG9kRXhwZTltcWo4cl9fQjFpS3FVeHc4YzF4VER6enduQVNlY0VUWnVlNkc0QlJHekdJUzlYVU04RXFRMkhyUklQM0U3ZlhibW5nTEc0c1k1d3pTcURUdHZMTQ?oc=5",
+  "track": "general",
+  "summary_tried": "2026-11-26"
+ },
+ {
+  "date": "2026-11-26",
+  "category": "超音波",
+  "importance": "中",
+  "headline": "機関誌（電子書籍版）2026年 第51巻7号を公開しました.",
+  "summary": "",
+  "why": "",
+  "source": "日本超音波検査学会",
+  "url": "https://www.jss.org/news/journal/n261126/",
+  "track": "general",
+  "summary_tried": "2026-11-26"
+ },
+ {
+  "date": "2026-11-26",
+  "category": "CT",
+  "importance": "低",
+  "headline": "【森ノ宮医療大学】大阪市「OEN」事業と連携したキャリア教育支援を実施！～緑中学校２年生がCT操作や内視鏡を体験する校 - ニコニコニュース",
+  "summary": "",
+  "why": "",
+  "source": "ニコニコニュース",
+  "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5uN1kyTzUtdUNwVmktVFFVeXhUQmwzdi0yTjFXVFdkbUFFTVBydzdkbXk0TXZKZmRTNVZOaXBNZ05OSTNNZVYxYlpmV05fcGxScDRlZHZDMDRYcThSeW1GTWtsYzY4S2k3ZEFQUjMxSGxLVEk?oc=5",
+  "track": "general",
+  "summary_tried": "2026-11-26"
+ },
+ {
+  "date": "2026-11-26",
+  "category": "放射線治療",
+  "importance": "低",
+  "headline": "なぜ放射線治療は広まらないのか～がんを切らずに治す選択肢～ - 時事メディカル",
+  "summary": "がんが見つかったとき、なぜ 放射線治療 は治療の選択肢として十分に広がらないのか。がんは手術で取り除くという考えが根強いからだろうか。切らずに治す機会を逃さないよう、 放射線治療 への理解を広めることは重要だ。",
+  "why": "",
+  "source": "時事メディカル",
+  "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5yQWdlSFdXYU9Va3pQMms0bG5YeGNXbWRGUEE3S3I5b2lDY29lbDlmYXRta2RIRDVEbHNwRGNQOXBkbkNkVm4tZ2N6aURUN29SX0HSAVJBVV95cUxOckFnZUhXV2FPVWt6UDJrNGxuWHhjV21kRlBBN0tyOW9pQ2NvZWw5ZmF0bWtkSEQ1RGxzcERjUDlwZG5DZFZuLWdjemlEVDdvUl9B?oc=5",
+  "track": "general",
+  "summary_tried": "2026-11-26"
+ },
+ {
   "date": "2026-11-25",
   "category": "マンモグラフィ",
   "importance": "中",
@@ -223,6 +283,18 @@
   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAzRWtCS2REYmpWQ3hGZzlqVGhOWU9NUy05OV9KS3JVYVNuVlZqa2Eydk1ZWWtyNjhYc0RLMmdoSkFDSTN2SkxkekM0dElrX2s1d2M0OHBGbXo2N3liWDMzWkU5YlQ1YnB5R19lRE9FWEtoZkRnVWtYRzFieUJGTDg?oc=5",
   "track": "general",
   "summary_tried": "2026-11-25"
+ },
+ {
+  "date": "2026-11-24",
+  "category": "学術",
+  "importance": "中",
+  "headline": "肝限局性結節性過形成と肝細胞腺腫の鑑別に必要な画像診断は何か？ - 日本医学放射線学会",
+  "summary": "肝限局性結節性過形成（focal nodular hyperplasia: FNH）は通常正常肝に発生する多血性の肝細胞性過形成結節であり，若年女性に多く発生する。局所の血流異常に対する非腫瘍性の反応性病変と言われてお […]…",
+  "why": "",
+  "source": "日本医学放射線学会",
+  "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1WaWJ3T3QxX3ZHT1NwN21zTVZKNUIyODZ4Y0Vlb1JoZ3dBWmZPQ1R2Tkpxa0FYWGdHaFhKamo2ZDJRRXo4dGw1T3JmYkJQWXBEcDJXRg?oc=5",
+  "track": "general",
+  "summary_tried": "2026-11-26"
  },
  {
   "date": "2026-11-23",

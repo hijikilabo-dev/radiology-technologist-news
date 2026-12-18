@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-18T11:32+09:00",
-  "added": 6,
+  "checked_at": "2026-12-18T19:40+09:00",
+  "added": 9,
   "total": 200,
   "sources": {
     "医療機能評価機構": {
@@ -27,7 +27,7 @@
       "last_ok": "2026-12-18"
     },
     "厚生労働省": {
-      "listed": 142,
+      "listed": 157,
       "picked": 0,
       "last_ok": "2026-12-18"
     },
@@ -59,7 +59,7 @@
     "愛媛県診療放射線技師会": {
       "listed": 0,
       "picked": 0,
-      "sample": "<!DOCTYPE html> <html lang=\"ja\"> <head> <meta charset=\"utf-8\"> <meta http-equiv=\"X-UA-Compatible\" content=\"IE=8\"> <meta name=\"viewport\" content=\"width=device-width\"> <title>愛媛県診療放射線技師会 | 愛媛県診療放射線技師会の公式HPです</title> <!--[if lt IE 9]> <script src=\"http://ie7-js.googlecode.com/svn/version/2.1(beta4)/IE9.js\"></script> <![endif]--> <script src=\"https://ehimeart.com/site/wp-content/themes/eart/js/device.js?v=1797561074\"></script> <link rel=\"stylesheet\" media=\"all\" href=\"https://ehimeart.com/site/wp-content/themes/eart/style.css?v=1797561074\"> <link rel=\"stylesheet\" media=\"screen and (max-width:767px)\" href=\"https://ehimeart.com/site/wp-content/themes/eart/st",
+      "sample": "<!DOCTYPE html> <html lang=\"ja\"> <head> <meta charset=\"utf-8\"> <meta http-equiv=\"X-UA-Compatible\" content=\"IE=8\"> <meta name=\"viewport\" content=\"width=device-width\"> <title>愛媛県診療放射線技師会 | 愛媛県診療放射線技師会の公式HPです</title> <!--[if lt IE 9]> <script src=\"http://ie7-js.googlecode.com/svn/version/2.1(beta4)/IE9.js\"></script> <![endif]--> <script src=\"https://ehimeart.com/site/wp-content/themes/eart/js/device.js?v=1797590342\"></script> <link rel=\"stylesheet\" media=\"all\" href=\"https://ehimeart.com/site/wp-content/themes/eart/style.css?v=1797590342\"> <link rel=\"stylesheet\" media=\"screen and (max-width:767px)\" href=\"https://ehimeart.com/site/wp-content/themes/eart/st",
       "last_ok": "2026-11-28",
       "failing_since": "2026-11-28",
       "failing_days": 21,
@@ -151,9 +151,10 @@
       "last_ok": "2026-12-18"
     },
     "MRIfan.net": {
-      "listed": 10,
-      "picked": 4,
-      "last_ok": "2026-12-18"
+      "error": "HTTPError: HTTP Error 503: Service Unavailable",
+      "last_ok": "2026-12-18",
+      "failing_since": "2026-12-18",
+      "failing_days": 1
     },
     "PMDA回収クラスI": {
       "listed": 0,
@@ -220,9 +221,10 @@
       "last_ok": "2026-12-18"
     },
     "医用画像情報学会雑誌": {
+      "feed_entries": 0,
+      "rss_items": 0,
       "contents_items": 5,
       "listed": 5,
-      "warning": "RSS: HTTP Error 502: Bad Gateway",
       "added": 0,
       "last_ok": "2026-12-18"
     },
@@ -251,8 +253,8 @@
       "last_ok": "2026-12-18"
     },
     "要約": {
-      "tried": 3,
-      "filled": 3,
+      "tried": 6,
+      "filled": 4,
       "remaining": 0
     },
     "香川県技師会の予定表": {
@@ -285,7 +287,7 @@
       "last_ok": "2026-12-18"
     },
     "香川県技師会のお知らせ(別枠)": {
-      "listed": 7,
+      "listed": 8,
       "last_ok": "2026-12-18"
     },
     "香川県技師会の求人": {
