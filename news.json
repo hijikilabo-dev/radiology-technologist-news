@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-19",
+    "category": "MRI",
+    "importance": "中",
+    "headline": "茨城MR研究会　2027年1月20日(水)",
+    "summary": "2027年1月20日(水) 18:30- 20:30 茨城MR研究会が web開催されます！茨城MR研究会日時：2027年1月20日(水) 18:30-20:30テーマ：MRIの進化と深化 - AI時代...",
+    "why": "",
+    "source": "MRIfan.net",
+    "url": "https://mrifan.net/events/23387",
+    "track": "official",
+    "summary_tried": "2026-12-19"
+  },
+  {
     "date": "2026-12-18",
     "category": "検診",
     "importance": "中",
@@ -2389,18 +2401,6 @@
     "why": "",
     "source": "PR TIMES",
     "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53b2U1WmxnY2JBR0pBN1BlTkNtaUxkNVNxbXp4Z1k4R2xMOUlBU2hlOUxyWkpxTnhmVDNZNm9pTF8ycndwVVFVUDVLTWEydy0ySmhWSnM1MTZTS1Voby13bzZ5bldibldsVkE?oc=5",
-    "track": "general",
-    "summary_tried": "2026-11-26"
-  },
-  {
-    "date": "2026-11-13",
-    "category": "MRI",
-    "importance": "中",
-    "headline": "本公開「MRMS」2026年度",
-    "summary": "",
-    "why": "",
-    "source": "日本磁気共鳴医学会",
-    "url": "https://www.jsmrm.jp/modules/news/index.php?content_id=754",
     "track": "general",
     "summary_tried": "2026-11-26"
   }
