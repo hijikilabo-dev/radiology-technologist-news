@@ -1,5 +1,17 @@
 [
   {
+    "date": "2026-12-17",
+    "category": "MRI",
+    "importance": "中",
+    "headline": "本公開「MRMS」2026年度",
+    "summary": "",
+    "why": "",
+    "source": "日本磁気共鳴医学会",
+    "url": "https://www.jsmrm.jp/modules/news/index.php?content_id=754",
+    "track": "general",
+    "summary_tried": "2026-12-19"
+  },
+  {
     "date": "2026-12-19",
     "category": "MRI",
     "importance": "中",
@@ -2389,18 +2401,6 @@
     "why": "",
     "source": "TBS NEWS DIG",
     "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNVVNVS2lqSXdFRjQ5WVRoSEZKWEF6Rl8yX1hCYTZiM1dYM2dYVDI0R3dkaTNXREZhdXc1bTA0aDUzdWJOX1JkWUJQMkhVSV9EOGtqRGJzVE5MRkpCZXZjcUgyeU9OS0tNWGFzaXNEM2pKZU93VTFXVW91WEZpa2dGNGxyNEdSbGxoNlhxMUlIU2tnZ0t3czBmM1pKV3E3REppQXlPbFlsbG5vdHFfbTJCZkdvQ2Q4MmZfeEZjZUVOdkl5QkRVZG1EM0R4Z0pUVUZ4R1RkTXo5eWd4NlJYOVlPTGpJSDZnUzB2aXp0ZG9OLWtfSmZ1NUE?oc=5",
-    "track": "general",
-    "summary_tried": "2026-11-26"
-  },
-  {
-    "date": "2026-11-26",
-    "category": "その他",
-    "importance": "低",
-    "headline": "遠隔画像診断のワイズ・リーディング、全国の医療機関の皆さまへ くまモンのぬいぐるみを届ける取り組みを開始 - PR TIMES",
-    "summary": "株式会社ワイズ・リーディングのプレスリリース（2026年11月26日 10時30分）遠隔画像診断のワイズ・リーディング、全国の医療機関の皆さまへ くまモンのぬいぐるみを届ける取り組みを開始…",
-    "why": "",
-    "source": "PR TIMES",
-    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE53b2U1WmxnY2JBR0pBN1BlTkNtaUxkNVNxbXp4Z1k4R2xMOUlBU2hlOUxyWkpxTnhmVDNZNm9pTF8ycndwVVFVUDVLTWEydy0ySmhWSnM1MTZTS1Voby13bzZ5bldibldsVkE?oc=5",
     "track": "general",
     "summary_tried": "2026-11-26"
   }
