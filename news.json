@@ -1,5 +1,65 @@
 [
   {
+    "date": "2026-12-23",
+    "category": "マンモグラフィ",
+    "importance": "低",
+    "headline": "「はさまない」MRI乳がん検診を全国へ。DWIBS法開発者・高原太郎の歩みを『月刊新医療』がCOVER STORYで紹介 - ニコニコニュース",
+    "summary": "",
+    "why": "",
+    "source": "ニコニコニュース",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9EWjF6V25wRDB0RHFsSzNiSTFRbS01c2JyQlFUVVRKMF9xYmlQYzlsR0szdjRyRkJOb2JSd245eDd3R3g5aURNcHRLV0F4TjZCTFpYTl9HWXB6MlJ5Mm0zMVJIc2VmSHFD?oc=5",
+    "track": "general",
+    "summary_tried": "2026-12-23"
+  },
+  {
+    "date": "2026-12-22",
+    "category": "マンモグラフィ",
+    "importance": "低",
+    "headline": "無痛MRI乳がん検診、連携施設は国内108施設に - Dellows News",
+    "summary": "株式会社ドゥイブス・サーチの代表医師・高原太郎の取り組みが、医療専門誌『月刊新医療』2027年1月号（No.625）のCOVER STORYに掲載された。誌面では、DWIBS（ドゥイブス）法の開発や、…",
+    "why": "",
+    "source": "Dellows News",
+    "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5RV2NiV1pldzlSeFFSWEtyWkw1eGpSN0RFZkRKd01yZk1pNVRUeE1EWnJ5VTBNcTk2Vk1HbXpuNjVsaEsxU244?oc=5",
+    "track": "general",
+    "summary_tried": "2026-12-23"
+  },
+  {
+    "date": "2026-12-22",
+    "category": "マンモグラフィ",
+    "importance": "低",
+    "headline": "「はさまない・造影剤を使わない」MRI乳がん検診の初期成績が、国際医学誌『Cancers』の表紙論文に - PR TIMES",
+    "summary": "株式会社ドゥイブス・サーチのプレスリリース（2026年12月22日 15時50分）「はさまない・造影剤を使わない」MRI乳がん検診の初期成績が、国際医学誌『Cancers』の表紙論文に…",
+    "why": "",
+    "source": "PR TIMES",
+    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBwM1Q0Y3JnN2t6NUU5VzR2TzEtNFlFRnhlQkVVQWRiQ19JczRTemFxdWhLbXNQaXo0SVlWaDBNSGxnM0gwalN5NUFSN2ZxcWRhdDZCeVdaS2hiaHpra2s1Q2RWRWFQcGV0VzlZ?oc=5",
+    "track": "general",
+    "summary_tried": "2026-12-23"
+  },
+  {
+    "date": "2026-12-22",
+    "category": "放射線治療",
+    "importance": "低",
+    "headline": "頭頸部がんの放射線治療後を予測、日立が治療方針検討を支えるAI技術を開発：医療技術ニュース - MONOist",
+    "summary": "日立製作所は、日立ハイテク、藤田医科大学と共同で、CT画像、臨床情報、遺伝子変異情報から放射線治療後の経過を予測するAI技術を開発した。頭頸部がん患者47例のデータで探索的に検証している。",
+    "why": "",
+    "source": "MONOist",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE45ZUZuM3NoNFlXcUxPV0dSM09OczFNMllkcGs2bkpaaXVtZzk3eGVzLVc2clZfbGNBWkdvZE9BWlp2cTJuM3E5NFhlUVJzanZ2U2dKVkdvSFNGd0lGa1FacGk3YzlsQkFlOVFBV05tbw?oc=5",
+    "track": "general",
+    "summary_tried": "2026-12-23"
+  },
+  {
+    "date": "2026-12-21",
+    "category": "CT",
+    "importance": "中",
+    "headline": "大腸癌が疑われる場合において，大腸CT（CT colonography）は勧められるか？ - 日本医学放射線学会",
+    "summary": "大腸CT（CT colonography）は，国内外において大腸癌の診断，治療前評価，およびスクリーニングを目的として行われている大腸の画像検査である。すでに海外においては，European Society of Ga […]…",
+    "why": "",
+    "source": "日本医学放射線学会",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1EcTllUnNRZG9wY1NLR1UxZEo4cWIycXFIWl9wS25zaHZLZDA2Q0V5TkNGT2k1RjZZVk1OQzVRSFFaRWVMOHVfWGVmd1FwdkszYXZxZQ?oc=5",
+    "track": "general",
+    "summary_tried": "2026-12-23"
+  },
+  {
     "date": "2026-12-22",
     "category": "制度",
     "importance": "高",
@@ -2340,66 +2400,6 @@
     "source": "原子力規制委員会",
     "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE44cHVoUG54VFZFdVlhRXVwS0hlSkprQndfM0x4d1BtLUJUanVVSl9BSVJVVkFpMnZnQ19iYUE4dnVwc00zeVlCbU1udFhvcGtmS0E?oc=5",
     "track": "general",
-    "summary_tried": "2026-12-01"
-  },
-  {
-    "date": "2026-12-01",
-    "category": "診療報酬・補助金",
-    "importance": "中",
-    "headline": "日本医学放射線学会 国際人材育成助成金制度応募要領",
-    "summary": "本助成制度は、世界の専門家が集う学術集会において講演・口頭発表を行う日本の若手研究者・専門人材を支援し、研究成果の国際発信と学術交流を促進することを目的としています。",
-    "why": "",
-    "source": "日本医学放射線学会",
-    "url": "https://www.radiology.jp/member_info/news_member/20261201_01.html",
-    "track": "general",
-    "summary_tried": "2026-12-01"
-  },
-  {
-    "date": "2026-12-01",
-    "category": "学術",
-    "importance": "中",
-    "headline": "日本医学放射線学会 2030年度会長の選出",
-    "summary": "会長選挙の投票は2027年4月の日本医学放射線学会定時社員総会（代議員会）にて行います。",
-    "why": "",
-    "source": "日本医学放射線学会",
-    "url": "https://www.radiology.jp/member_info/news_member/20261201_1.html",
-    "track": "general",
-    "summary_tried": "2026-12-01"
-  },
-  {
-    "date": "2026-11-25",
-    "category": "その他",
-    "importance": "中",
-    "headline": "[TRS] ASCI 2027 & TRC 2027",
-    "summary": "",
-    "why": "",
-    "source": "日本医学放射線学会",
-    "url": "https://www.radiology.jp/member_info/trs.html",
-    "track": "general",
-    "summary_tried": "2026-12-01"
-  },
-  {
-    "date": "2026-11-30",
-    "category": "検診",
-    "importance": "中",
-    "headline": "第66回総会時第12回胃がん検診専門技師研修会プログラムのご案内",
-    "summary": "第66回総会時 の第12回胃がん検診専門技師研修会は、「オンデマンド配信」で開催いたします。 ご周知のとおり、胃がん検診専門技師認定の更新では、 本学会専門技師研修会の10単位取得が必修 となっておりますので、奮ってご参加いただきますようお願い申し上げます。",
-    "why": "",
-    "source": "日本消化器がん検診学会",
-    "url": "https://www.jsgcs.or.jp/news/archives/1159",
-    "track": "general",
-    "summary_tried": "2026-12-01"
-  },
-  {
-    "date": "2026-12-01",
-    "category": "マンモグラフィ",
-    "importance": "高",
-    "headline": "診療ガイドライン2026年版 web公開のお知らせ",
-    "summary": "トップページ中央のバナーもしくはホームページコンテンツ「学会誌・刊行物」からもご覧いただけます。",
-    "why": "推奨内容の変更点を確認し、普段の撮影条件やプロトコルと照らし合わせておきましょう。",
-    "source": "日本乳癌学会",
-    "url": "https://www.jbcs.gr.jp/modules/info/index.php?content_id=116",
-    "track": "official",
     "summary_tried": "2026-12-01"
   }
 ]
