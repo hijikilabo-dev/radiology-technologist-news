@@ -1,6 +1,18 @@
 [
   {
     "date": "2026-12-26",
+    "category": "その他",
+    "importance": "低",
+    "headline": "高原クリニックイノベーティブスキャン、公式ホームページをリニューアル ― 症例画像を通じた画像診断医療の情報発信を強化 - Infoseek",
+    "summary": "がん検診で認められるがん以外の所見についても解説。DWIBS法の開発者・高原太郎医師が取り組む画像診断医療と施設づ…",
+    "why": "",
+    "source": "Infoseek",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAwcS1PTHJIcnczUVpIREZrQnpIRWR3X3JNd21YcEp2Z3RsNF9xUFBGZzdDRmdoWnZYalJKamgzZy1JZGhrZjdmakZBb2FUbVFaNzNLUmNJdXNWc3g4Z1FwSnVsb0g3VDF6b3BzMGpGZGxRdw?oc=5",
+    "track": "general",
+    "summary_tried": "2026-12-27"
+  },
+  {
+    "date": "2026-12-26",
     "category": "CT",
     "importance": "低",
     "headline": "高原クリニックが公式サイト刷新、MRIとCTの症例画像を順次紹介 - とれまがニュース",
@@ -2379,18 +2391,6 @@
     "why": "",
     "source": "日本X線CT専門技師認定機構",
     "url": "https://ct-ninteikikou.jp/form/other/changeinfo#d20261016",
-    "track": "official",
-    "summary_tried": "2026-12-04"
-  },
-  {
-    "date": "2026-10-07",
-    "category": "CT",
-    "importance": "中",
-    "headline": "X線CT認定技師の皆様へ第10回機構主催講習会(スキルアップセミナー)概要を更新しました。",
-    "summary": "本機構主催スキルアップセミナーについて（日本X線CT専門技師認定機構）",
-    "why": "",
-    "source": "日本X線CT専門技師認定機構",
-    "url": "https://www.ct-ninteikikou.jp/syusai/syusai_info.html#d20261007",
     "track": "official",
     "summary_tried": "2026-12-04"
   }
